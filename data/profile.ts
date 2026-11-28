@@ -1,0 +1,25 @@
+export const profile = {
+  name: "Daffa Arkhabista",
+  initials: "DA",
+  role: "Information Systems Student",
+  tagline: "Learning, building, and finding my way.",
+  photo: "/images/daffa-profile.jpg",
+  university: "Universitas Mulawarman",
+  faculty: "Faculty of Engineering",
+  major: "Information Systems",
+  vocationalSchool: "SMKN 4 Penajam Paser Utara",
+  vocationalMajor: "Teknik Jaringan Komputer dan Telekomunikasi",
+  location: "Samarinda · Indonesia",
+  year: "2026",
+  interests: ["IT SUPPORT", "NETWORKING", "WEB DEVELOPMENT"],
+  paragraphs: [
+    "My interest in technology started with computers and networking when I studied Teknik Jaringan Komputer dan Telekomunikasi at SMKN 4 Penajam Paser Utara.",
+    "I enjoy learning through hands-on practice—developing skills in IT support, computer networking, and web development one step at a time.",
+  ],
+  exploring: ["Web Development", "Networking", "Information Systems"],
+  contact: {
+    email: "daffaarkha17@gmail.com",
+    linkedin: "https://www.linkedin.com/in/daffaarkhabista",
+    github: "https://github.com/takanashi-daffa",
+  },
+};
